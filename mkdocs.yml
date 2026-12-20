@@ -1,0 +1,6 @@
+site_name: Metal CNC Parts Guide
+site_description: GD&T basics for CNC machined metal parts - datums, feature control frames, tolerances, and inspection.
+theme:
+  name: readthedocs
+nav:
+  - GD&T Basics: index.md
