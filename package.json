@@ -1,0 +1,13 @@
+{
+  "name": "metal-cnc-parts-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static guide to CNC machining for robotics and metal CNC parts.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
